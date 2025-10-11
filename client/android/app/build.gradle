@@ -93,10 +93,10 @@ android {
     }
     signingConfigs {
         debug {
-            storeFile file('mykeystore.jks')
-            storePassword '12345678'
+            storeFile file('mykeystor.jks')
+            storePassword '123456789'
             keyAlias 'key0'
-            keyPassword '12345678'
+            keyPassword '123456789'
         }
     }
     buildTypes {

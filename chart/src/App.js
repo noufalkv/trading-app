@@ -4,7 +4,7 @@ import { Colors } from "./Colors";
 import io from "socket.io-client";
 import { calculatePriceChange } from "./Utils";
 import { useLocation, BrowserRouter as Router } from "react-router-dom";
-import Demo from "./AppDemo";
+// import Demo from "./AppDemo";
 
 function App() {
   const chartContainerRef = useRef();
@@ -63,7 +63,7 @@ function App() {
       timeVisible: true,
     });
 
-    const socket = io("http://localhost:4000", {
+    const socket = io("http://localhost:3000", {
       withCredentials: true,
       extraHeaders: {
         access_token:token

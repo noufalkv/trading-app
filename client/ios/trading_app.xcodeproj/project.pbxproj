@@ -14,9 +14,9 @@
 		26308B2D11964844BE07E160 /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E125B3CC5CF14107B3788CB3 /* Roboto-Light.ttf */; };
 		32DC22E1547A4FFB9F5B9E4B /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 768BAFE680B14D2C8FC3166E /* Roboto-Bold.ttf */; };
 		5D93985FB445481C8919F3A5 /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B35538FDCC66454DAEC1D2C7 /* Roboto-Medium.ttf */; };
+		646350B70883B341FB838422 /* libPods-trading_app.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FDC3C059BD3EF5D7BFC97D96 /* libPods-trading_app.a */; };
 		659E59F06385BC707A66D0BA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
-		76F4D72B884DC3C03C6BDE96 /* libPods-trading_app.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 6BE50E1E4E402E96F72BC00B /* libPods-trading_app.a */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		A1726D6A5081437B91845BF7 /* Roboto-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CD9BC2472A374583B427C718 /* Roboto-Black.ttf */; };
 		D661F6FEF8BC48D98A2E31AF /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EED32640E52244DC8EA2D2E1 /* Manrope-Regular.ttf */; };
@@ -28,13 +28,12 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = trading_app/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = trading_app/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = trading_app/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3A5757769A97115428F56ED7 /* Pods-trading_app.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-trading_app.debug.xcconfig"; path = "Target Support Files/Pods-trading_app/Pods-trading_app.debug.xcconfig"; sourceTree = "<group>"; };
+		435EB36586D24F38B3E7500B /* Pods-trading_app.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-trading_app.release.xcconfig"; path = "Target Support Files/Pods-trading_app/Pods-trading_app.release.xcconfig"; sourceTree = "<group>"; };
 		53D0B309A69F4A21840782DE /* Roboto-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Thin.ttf"; path = "../src/assets/fonts/Roboto-Thin.ttf"; sourceTree = "<group>"; };
-		6BE50E1E4E402E96F72BC00B /* libPods-trading_app.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-trading_app.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		6F25CE4DC9AF3F6BFF9764E2 /* Pods-trading_app.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-trading_app.debug.xcconfig"; path = "Target Support Files/Pods-trading_app/Pods-trading_app.debug.xcconfig"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = trading_app/AppDelegate.swift; sourceTree = "<group>"; };
 		768BAFE680B14D2C8FC3166E /* Roboto-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Bold.ttf"; path = "../src/assets/fonts/Roboto-Bold.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = trading_app/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		AB1962D89AAB9FA26B98F529 /* Pods-trading_app.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-trading_app.release.xcconfig"; path = "Target Support Files/Pods-trading_app/Pods-trading_app.release.xcconfig"; sourceTree = "<group>"; };
 		B35538FDCC66454DAEC1D2C7 /* Roboto-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Medium.ttf"; path = "../src/assets/fonts/Roboto-Medium.ttf"; sourceTree = "<group>"; };
 		B95FF7F2568C4654B4A002D2 /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Manrope-SemiBold.ttf"; path = "../src/assets/fonts/Manrope-SemiBold.ttf"; sourceTree = "<group>"; };
 		BFBF62B55B6A4CCB9E83FDAE /* Lato-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Lato-Regular.ttf"; path = "../src/assets/fonts/Lato-Regular.ttf"; sourceTree = "<group>"; };
@@ -43,6 +42,7 @@
 		ECEB2424184D40818C659E88 /* Roboto-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Roboto-Regular.ttf"; path = "../src/assets/fonts/Roboto-Regular.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		EED32640E52244DC8EA2D2E1 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Manrope-Regular.ttf"; path = "../src/assets/fonts/Manrope-Regular.ttf"; sourceTree = "<group>"; };
+		FDC3C059BD3EF5D7BFC97D96 /* libPods-trading_app.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-trading_app.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -50,7 +50,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				76F4D72B884DC3C03C6BDE96 /* libPods-trading_app.a in Frameworks */,
+				646350B70883B341FB838422 /* libPods-trading_app.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -73,7 +73,7 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				6BE50E1E4E402E96F72BC00B /* libPods-trading_app.a */,
+				FDC3C059BD3EF5D7BFC97D96 /* libPods-trading_app.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -127,8 +127,8 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				6F25CE4DC9AF3F6BFF9764E2 /* Pods-trading_app.debug.xcconfig */,
-				AB1962D89AAB9FA26B98F529 /* Pods-trading_app.release.xcconfig */,
+				3A5757769A97115428F56ED7 /* Pods-trading_app.debug.xcconfig */,
+				435EB36586D24F38B3E7500B /* Pods-trading_app.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -140,13 +140,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "trading_app" */;
 			buildPhases = (
-				EFAF980649B96B28FFE54C88 /* [CP] Check Pods Manifest.lock */,
+				2DF69E7A90D0367DA791779F /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				AFC80E6FC8D85E33454C5E00 /* [CP] Embed Pods Frameworks */,
-				CEC809D2C4C01FC3CBB99978 /* [CP] Copy Pods Resources */,
+				7296DF3069C92EC15D9D80F0 /* [CP] Embed Pods Frameworks */,
+				AA6902C3D24F8F9379F2E070 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -227,41 +227,7 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
 		};
-		AFC80E6FC8D85E33454C5E00 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		CEC809D2C4C01FC3CBB99978 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		EFAF980649B96B28FFE54C88 /* [CP] Check Pods Manifest.lock */ = {
+		2DF69E7A90D0367DA791779F /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -283,6 +249,48 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
+		7296DF3069C92EC15D9D80F0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AA6902C3D24F8F9379F2E070 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-trading_app/Pods-trading_app-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -299,12 +307,12 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6F25CE4DC9AF3F6BFF9764E2 /* Pods-trading_app.debug.xcconfig */;
+			baseConfigurationReference = 3A5757769A97115428F56ED7 /* Pods-trading_app.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = S7397GRXQ8;
+				DEVELOPMENT_TEAM = CY8K7VGM8F;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = trading_app/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
@@ -318,8 +326,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "com.trading-app";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.trading-app";
 				PRODUCT_NAME = trading_app;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -329,12 +336,12 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AB1962D89AAB9FA26B98F529 /* Pods-trading_app.release.xcconfig */;
+			baseConfigurationReference = 435EB36586D24F38B3E7500B /* Pods-trading_app.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = S7397GRXQ8;
+				DEVELOPMENT_TEAM = CY8K7VGM8F;
 				INFOPLIST_FILE = trading_app/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -347,8 +354,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
-				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "com.trading-app";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.trading-app";
 				PRODUCT_NAME = trading_app;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
